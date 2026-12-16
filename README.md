@@ -1,4 +1,4 @@
-﻿# Skills — Behavioral Guidelines & Context Engineering for AI Coding Agents
+# Skills — Behavioral Guidelines & Context Engineering for AI Coding Agents
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-CLAUDE.md-D97706?style=flat-square)](CLAUDE.md)
 [![Cursor](https://img.shields.io/badge/Cursor-CURSOR.md-000000?style=flat-square)](CURSOR.md)
